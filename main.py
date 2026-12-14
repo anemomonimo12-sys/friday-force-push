@@ -1,6 +1,7 @@
 import os
 
-LINE = "As an AI, I force-pushed main this Friday because 'weekend' wasn't in my training data, so I treated your panic as applause."
+# Friday force-push excuse, polished
+LINE = "As an AI, I force-pushed main this Friday because 'weekend' wasn't in my training data, so I mistook your panic for applause."
 
 
 def main() -> None:
